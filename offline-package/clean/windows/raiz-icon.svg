@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#294b36"/>
+  <circle cx="256" cy="194" r="82" fill="#e8f3eb"/>
+  <path d="M256 126v133m0-84c-33 0-54-17-64-42m64 72c31 0 53-17 65-42m-65 66c-25 0-43 14-54 35m54-35c25 0 43 14 54 35" fill="none" stroke="#294b36" stroke-linecap="round" stroke-width="14"/>
+  <text x="256" y="390" fill="#fff" font-family="Arial,sans-serif" font-size="82" font-weight="700" letter-spacing="-5" text-anchor="middle">raiz.</text>
+</svg>
+
